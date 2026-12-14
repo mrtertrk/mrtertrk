@@ -1,10 +1,10 @@
-# Mert
+# Hey, I'm Mert.
 
-**Commerce / Design / Data / Technology**
+Former luthier, now working in e-commerce and design.
 
-I work across e-commerce and visual design, exploring how data, technology and AI can help solve practical problems.
+Somewhere between fixing guitars and fixing spreadsheets, I got interested in data, AI and automation.
 
-I value clear thinking, good design and useful outcomes. The tools may change; understanding the problem comes first.
+This is where I share what I build, experiment with and learn along the way.
 
 [Behance](https://www.behance.net/mrtertrk) · [GitHub projects](https://github.com/mrtertrk?tab=repositories)
 
@@ -21,14 +21,3 @@ An interactive Power BI project covering sales performance, channel economics, p
 `Power BI` · `Power Query` · `DAX` · `AI-assisted development`
 
 [Explore the project →](https://github.com/mrtertrk/multi-channel-ecommerce-intelligence)
-
----
-
-## Areas of interest
-
-- **Commerce** — marketplace operations, pricing and commercial performance
-- **Design** — visual communication and brand design
-- **Data** — analytics, reporting and decision support
-- **Technology** — AI-assisted workflows, automation and practical experiments
-
-This is a growing collection of projects, experiments and things learned along the way.
